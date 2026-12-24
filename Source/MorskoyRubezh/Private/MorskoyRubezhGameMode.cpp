@@ -1,14 +1,7 @@
-#pragma once
+#include "MorskoyRubezhGameMode.h"
+#include "MorskoyRubezhPlayerController.h"
 
-#include "CoreMinimal.h"
-#include "GameFramework/GameModeBase.h"
-#include "MorskoyRubezhGameMode.generated.h"
-
-UCLASS()
-class MORSKOYRUBEZH_API AMorskoyRubezhGameMode : public AGameModeBase
+AMorskoyRubezhGameMode::AMorskoyRubezhGameMode()
 {
-    GENERATED_BODY()
-
-public:
-    AMorskoyRubezhGameMode();
-};
+    PlayerControllerClass = AMorskoyRubezhPlayerController::StaticClass();
+}
